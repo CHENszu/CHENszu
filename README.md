@@ -25,8 +25,9 @@
 * Harness RAG
 --- 
 ### 💼 工作经历
-**华为（深圳） | AI 模型工程师（Agent 技术）| 2027.06 - future**
----
+**华为（深圳） | AI 模型工程师（Agent 技术）| 2027.06 - future**  
+* 财经it
+--- 
 ### 🔬 科研项目
 **GNN空间转录组数据聚类模型研发 | 项目负责人 | 2024.09 - 2025.08**  
 - 模型创新：基于 Encoder-Decoder 框架提出了带注意力机制的双重平滑聚类模型[FlatST](https://github.com/CHENszu/FlatST)；
